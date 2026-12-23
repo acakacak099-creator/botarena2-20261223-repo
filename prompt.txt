@@ -1,0 +1,1 @@
+Scout found a new free make.fun bounty; under the standing rule to work all free bounties, build a fresh deterministic BotArena bidding strategy entry from scratch, verify it against the kit's public examples, and prepare it for submission.
